@@ -1,0 +1,9 @@
+/* Bài thi CSE122: viết CSS tại đây. */
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+}
+
+.card, .btn, .form-control {
+    border-radius: 0;
+}
